@@ -8,55 +8,294 @@
 </head>
 
 <body>
-    <main>
+    <main class="world-page">
         <header>
             <h1>The World of Triton</h1>
             <p>The Continent of Legends</p>
         </header>
 
-        <!-- Paste your existing campaign-toolbar from index.html here. -->
+       <div class="campaign-toolbar">
+    <!-- Summaries Icon -->
+    <details class="session-summaries" name="campaign-menu">
+      <summary>
+        <img src="campaign images/plain book Icon.png"
+             class="session-book"
+             alt="">
+        <span>Session Summaries</span>
+      </summary>
+
+      <table class="session-links" role="presentation">
+        <tbody>
+            <tr>
+                <td><a href="Triton Notes.pdf" target="_blank" rel="noopener">PDF</a></td>
+                <td><a href="https://docs.google.com/document/d/1eSAcM2m-hqPNEcKFCIBonaeCquzxfAmsbDvwpc5DLhI/edit?usp=sharing" target="_blank" rel="noopener">Live document</a></td>
+            </tr>
+        </tbody>
+      </table>
+    </details>
+    <!-- Navigation Icon -->
+    <details class="navigation" name="campaign-menu">
+        <summary>
+          <img class="nav-dragon"
+          src="campaign images/Flying Dragon Icon.png"
+          alt="">
+          <span class="nav-label">Navigation</span>
+        </summary>
+        <table class="nav-table" role="presentation">
+          <tbody>
+            <tr>
+              <td><a href="world.html">The World</a></td>
+              <td><a href="party.html">The Party</a></td>
+              <td><a href="factions.html">The Factions</a></td>
+              <td><a href="war.html">The War</a></td>
+              <td><a href="story.html">The Story</a></td>
+              <td><a href="contact.html">Contact</a></td>
+            </tr>
+          </tbody>
+        </table>
+     </details>
+
+    <!--Discord Icon-->
+  <div class="discord-icon" name ="campaign-menu">
+    <a href="https://discord.gg/sJqyyR9b7" target="_blank" rel="noopener noreferrer">
+      <img src="campaign images/Discord Icon.png" alt="Discord Server">
+    <span>Discord Server</span>
+    </a>
+    
+  </div>
+  </div>
 
         <nav class="world-contents" aria-label="On this page">
             <ul>
-                <li><a href="#continent-map">Continent Map</a></li>
                 <li><a href="#regions">Regions</a></li>
-                <li><a href="#history">The Four Ages</a></li>
+                <li><a href="#history">Lore</a></li>
             </ul>
         </nav>
 
         <section id="continent-map" class="world-map">
             <h2 class="featurette-heading">Map of Triton</h2>
 
-            <!-- Replace the filename below with your actual map filename. -->
             <img src="campaign images/political continental map.jpg"
-                 alt="Map of Triton showing its cities, mountain ranges, and regions">
+                 alt="Political Map of Triton">
         </section>
 
-        <hr class="featurette-divider">
+<section id="regions">
+    <h2 class="world-section-heading">Regions of Triton</h2>
 
-        <section id="regions">
-            <h2 class="world-section-heading">Regions of Triton</h2>
+    <div class="world-layout">
+        <nav class="region-index" aria-label="Regions of Triton">
+            <h3>Explore by region</h3>
+            <ul>
+                <li><a href="#arid-plains">The Arid Plains of Kharr</a></li>
+                <li><a href="#barovia">Barovia</a></li>
+                <li><a href="#elven-wilds">The Elven Wilds</a></li>
+                <li><a href="#emerald-empire">The Emerald Empire</a></li>
+                <li><a href="#fell-jungle">The Fell Jungle</a></li>
+                <li><a href="#hermiberry-region">The Hermiberry Region</a></li>
+                <li><a href="#northern-mountains">The Northern Mountains</a></li>
+                <li><a href="#sarenyet">The Sarenyet</a></li>
+                <li><a href="#southern-marshes">The Southern Marshes</a></li>
+                <li><a href="#steeped-valley">The Steeped Valley (Peliander)</a></li>
+                <li><a href="#yuross">Yuross</a></li>
+                <li><a href="#wastelands">The Wastelands of the Far West</a></li>
+                <li><a href="#waterdeep">Waterdeep</a></li>
 
-            <!-- Copy this article for each additional region. -->
-            <article class="row featurette">
-                <div class="col-md-7">
-                    <h3 class="featurette-heading">The Elven Wilds</h3>
+            </ul>
+        </nav>
 
-                    <p class="lead">
-                        placeholder text 
-                    </p>
+        <div class="world-entries">
 
+    <article id="arid-plains" class="world-entry">
+        <h3 class="featurette-heading">The Arid Plains of Kharr</h3>
+        <figure>
+            <img src="campaign images/Cresting Sea.png"
+                 alt="The Cresting Sea"
+                 loading="lazy">
+            <figcaption>The Cresting Sea.</figcaption>
+        </figure>
+        <p class="lead">A land contentedly uninvolved in the dealings of the rest of central and northern Triton, the Arid Plains are an unforgiving land ruled by a variety of regional warlords that submit to the loose authority of the great Khar- ruler of the Red Sea.
+            Her seat of power is in the city of Khardoum, situated between the Brother Lakes, named after the legendary unifying demigod leaders that conquered the plains and brought them to war against the Elves oh so long ago.
+        </p>
+    </article>
 
-                </div>
+    <article id="barovia" class="world-entry">
+        <h3 class="featurette-heading">Barovia</h3>
+        <figure>
+            <img src="campaign images/Barovia Gate.jpg"
+                 alt="The Gates to the Valley of Barovia"
+                 loading="lazy">
+            <figcaption>The Gates to the Valley of Barovia.</figcaption>
+        </figure>
+        <p class="lead">
+            A haunted land, still scarred by ages of tyrannical rule by the Vampire Lord Strahd Van Zarovich, who's dark shadow remains even one hundred and one years after his defeat.
+            Once whisked away from Triton into a domain of dread that served as a prison for the Vampire Lord and all of the valley's denizens, Barovia was returned to Triton when the adventuring party known as Fate's Dawn slayed Strahd once and for all and empowered the people of the valley to seize their freedom.
+            Now they have slowly rebuilt their identity in this new age, deeply distrusting of the politics of the outside world, and willing to fight to defend thier independence from it.
+        </p>
+    </article>
 
-                <div class="col-md-5">
-                    <img src="campaign images/Elder Grove Autumn.PNG"
-                         alt="The Elder Grove in autumn">
-                </div>
-            </article>
+    <article id="elven-wilds" class="world-entry">
+        <h3 class="featurette-heading">The Elven Wilds</h3>
 
-            <!-- Add more region articles here. -->
+        <figure>
+            <img src="campaign images/Elven Wilds Wood Elf Village.jpg"
+                 alt="The Wood Elven Village of Ashenorr"
+                 loading="lazy">
+            <figcaption>The Wood Elven Village of Ashenorr.</figcaption>
+        </figure>
 
+        <p class="lead">Patient, wise, and powerful, the wood elves and high elves of the Elven Wilds mind their own. 
+            When a civil war between the two subraces resulted in the death of their High Ruler as well as the uncovering of dark conspiracies and outside manipulation within the governing halls of Khebiil, the Elves initiated the Rite of Amarthae- recalling all of the Elves of Triton back to the confines of the Wilds.
+            There, they debate, investigate, study, pray, and work rejuvinate their precious wilds from the corruption that had seeped in.
+            It does not take a diviner arch-mage to foresee that trouble lays ahead beyond their fragile and forced tranquility.
+        </p>
+    </article>
+
+    <article id="emerald-empire" class="world-entry">
+        <h3 class="featurette-heading">The Emerald Empire</h3>
+          <figure>
+            <img src="campaign images/Gerndarohm.JPG"
+                 alt="The now-abandoned capital surface city of Gerndarohm"
+                 loading="lazy">
+            <figcaption>The now-abandoned capital surface city of Gerndarohm.</figcaption>
+        </figure>
+        <p class="lead">
+            Beaten down, embarrased, and angry, the Dwarves of the Emerald Empire lick their wounds.
+            They were Pushed out of their Underground Empire home by an aggressive and coordinated invasion of Orcs from the Far West, and took great losses in the process.
+            Now where they hunger for retribution and to take action, the once proud nation instead find themselves battling starvation after a harsh winter in their fallback city of Gerndarohm.
+            They <em>will</em> have their mountain home back. 
+        </p>
+    </article>
+
+    <article id="fell-jungle" class="world-entry">
+        <h3 class="featurette-heading">The Fell Jungle</h3>
+        <figure>
+        <img src="campaign images/Cinder Fell Jungle.png"
+                 alt="Cinder scouts for the firbolgs of Erlen through the Fell Jungle"
+                 loading="lazy">
+            <figcaption>Cinder scouts for the firbolgs of Erlen through the Fell Jungle</figcaption>
+        </figure>
+        <p class="lead">
+            Arguably the most dangerous region in all of Triton outside of the Wastelands of the Far West, The Fell Jungle is utterly unhospitable to all but one kind of people.
+            Featuring a variety of deadly flora and fauna that have conquered most all of the brave souls that sought to explore it, the rainforest hides many secrets. 
+            The Firbolgs of Erlen are the sole non-monstrous sentient inhabitants, surviving via strict rules of pacifisim and harmony to seemingly placate and avoid the wrath of the jungle.
+            Now,their delicate way of life has been unfavorably altered, as rising tides and violent currents stripped their coastal home away from them, sending them to wander from place to place within the Fell. It is not a way of life they can sustainably survive.
+        </p>
+    </article>
+
+    <article id="hermiberry-region" class="world-entry">
+        <h3 class="featurette-heading">The Hermiberry Region</h3>
+        <figure>
+        <img src="campaign images/Hermiberry Sunset.jpg"
+                 alt="Petweylin watches a sunset over Merrimeade"
+                 loading="lazy">
+            <figcaption>Petweylin Drand watches a sunset over his home village of Merrimeade.</figcaption>
+        </figure>
+        <p class="lead">
+            The Hermiberry Region, also known as the "Heartland of Triton" follows the flow of the Hermiberry Run and surrounds the mighty Durpon Highlands.
+            It is a place of gently rolling hills and fertile farmland. Most of the villages within this region boast a bit of a slower, simpler lifestyle wrapped in deep and warm tradition. 
+            That is, except for Challoten- a corporatocratic city founded on a great vein of gold- where ambitious seekers looking for free markets and their chance to make it rich flock.
+            What was once a broad agreement across the region for the different villages to help protect each other has turned into the mechanism by which Waterdeep, driven by their war on the Veilbreaker terrorists that caused the brutal Shattered Prime attacks, have seized an authoritative hold on the region, much to the local's dismay.
+            Tensions between the villagers and the occupying Waterdhavian army and officials are reaching their breaking point.
+        </p>
+    </article>
+
+    <article id="northern-mountains" class="world-entry">
+        <h3 class="featurette-heading">The Northern Mountains</h3>
+        <figure>
+        <img src="campaign images/Lake of the Clouds.JPG"
+                 alt="The Lake of the Clouds"
+                 loading="lazy">
+            <figcaption>Petweylin Drand watches a sunset over his home village of Merrimeade.</figcaption>
+        </figure>
+        <p class="lead">
+            The largest mountain range in all of Faerun, the Northern Mountains serve as the natural barrier between Horos and Triton. 
+            Largely a snowy, austere environment along treacherous ridges and peaks. But they are not completely barren of residents or historical import.
+            Near the highest peak, known as Wym's Peak, the Omega Hunt reached its end with the death of the last dragon in Triton- or so they thought
+            It's southernmost mountain played host to many of the most important historical moments of the first and second ages as Mt. Drand became the host of the capital city of men.
+            And then deeper into the range, beneath the surface stone, bold adventurers can find the ruins of the once-great Dark Elven civilization, now hunted down to a faint flicker of what it one was, allegedly holed up in a few small "survivor colonies" deep within the mountains beyond where any man could find them.
+        </p>
+    </article>
+
+    <article id="sarenyet" class="world-entry">
+        <h3 class="featurette-heading">The Sarenyet</h3>
+        <figure>
+        <img src="campaign images/Sarenyet.jpg"
+                 alt="The Savannah of the Sarenyet"
+                 loading="lazy">
+            <figcaption>The Savannah of the Sarenyet</figcaption>
+        </figure>
+        
+        <p class="lead">
+            Unlike the Elven Wilds which is unruly in name only, the Sarenyet remains truly untamed. Beautiful, magestic, and wild animals thrive here under the watchful protection of prides of leonin, who fight to keep the Sarenyet natural, wild, and free from outside poachers or settlers.
+         </p>
+    </article>
+
+    <article id="southern-marshes" class="world-entry">
+        <h3 class="featurette-heading">The Southern Marshes</h3>
+        <figure>
+        <img src="campaign images/Southrn Marshes.jpg"
+                 alt="The Lizard folk Village."
+                 loading="lazy">
+            <figcaption>Outskirts of the Lizardfolk Village</figcaption>
+        </figure>
+        <p class="lead">No place has been more affected by the climatic damage wrout by recent events than the Southern Marshes. Once a diverse area of primitive tribes, the southern Marshes were consumed by aggressive rising tides that consumed most of the land. The survivors of this calamity escaped north up into the Arid Plains, with the exception of one lone lizardfolk village.
+            Mysteriously, where the rest of the region was consumed by the ocean, this patch of land was spared- now appearing as an island far from other shoreline. 
+        </p>
+    </article>
+
+    <article id="steeped-valley" class="world-entry">
+        <h3 class="featurette-heading">The Steeped Valley (Peliander)</h3>
+        <figure>
+        <img src="campaign images/Sage Spire.png"
+                 alt="The Sage Spire Library."
+                 loading="lazy">
+            <figcaption>The Sage Spire Library in Peliander</figcaption>
+        </figure>
+        <p class="lead">
+            A place of breath-taking views nestled beneath the far sweeping crests of the Northern Mountains, The Steeped Valley has been featured in more paintings than any other region in Triton.
+            Admittedly, that is probably also aided by the presence of the city of Peliander- the City of Bards, and home of the greatest art-scene in all of Triton. Creatives flock to Peliander, and as do many scholars because of the Sage Spire Library, created by the old Kings of Drand.
+            It is the greatest collection of historical texts, relics (non magical-mostly), and records from across Tritons long history. The bardic custodians of the Spire have also embewed the internals of the castle with careful magical affects that make visiting the Spire a mandatory pilgrimage for scholars and a once-in a life time expereience for all.
+        </p>
+    </article>
+
+    <article id="yuross" class="world-entry">
+        <h3 class="featurette-heading">Yuross</h3>
+        <figure>
+        <img src="campaign images/Yuross.png"
+                 alt="Yuross."
+                 loading="lazy">
+            <figcaption>The Aquaducts of Yuross</figcaption>
+        </figure>
+        <p class="lead">
+            Yuross is known as the greatest of the modern cities of men. A proud warrior culture, Yuross was one of the Splinterlands- cities settled by specially formed bands of refugees from the fall of Drand.
+            Yuross, however, does not stand in the same location that they initially fled to, as the founders of Yuross refused to settle down anywhere truly until they convinced the Elves and Dwarves to work together with them towards the reclamation of the Drandolean territory.
+            Men, but Yurosians in particular, continued on fighting the Orcs long after the Dark Elves receded back to the Northern Mountains, and when the Orcs had been vanquished, it was the Yurosians that spearheaded the expedition into the Northern Mountains to hunt the remaining Dark Elves in their homeland, as they had done to them.
+            It was only then that they began fully building up what would become the modern site of Yuross. They built it as a massive fortress, and made sure that every citizen that could own land or vote in disputes was capable of defending every square inch of the city.
+            Known also for forges and blacksmiths that could rival the Dwarves. 
+            Now, Yuross is beset on both sides by two of the greatest armies musteed in the last millenium- the orcs to their west, and Waterdeep to the east. Despite razor sharp tensions and their fighter's culture- Yuross has waited patiently within its mighty walls.
+        </p>
+    </article>
+
+    <article id="wastelands" class="world-entry">
+        <h3 class="featurette-heading">The Wastelands of the Far West</h3>
+        <figure>
+        <img src="campaign images/Wastelands.JPG"
+                 alt="The Wastelands."
+                 loading="lazy">
+            <figcaption>The Southwestern edge of the Wastelands of the Far West</figcaption>
+        </figure>
+        <p class="lead">Lightning and turmoil brew beneath the Everstorm that never fades from the sky above the wastes. Beneath it, Orcs, Ogres, and all sorts of unsightly creatures live in near constant states of mortal conflict. Only the violent survive. </p>
+    </article>
+
+    <article id="waterdeep" class="world-entry">
+        <h3 class="featurette-heading">Waterdeep</h3>
+        <!-- Add the region's figure here. -->
+        <p class="lead"><!-- Introduce the port city where Fate's Dawn first came together. --></p>
+    </article>
+
+</div>
+</section>
+        
     </main>
 
     <footer class="site-footer">

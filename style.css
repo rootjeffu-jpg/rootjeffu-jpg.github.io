@@ -135,13 +135,16 @@ main > header p {
     shape-margin: 0.5rem;
 }
 
-.war-link,
-.world-link,
-.faction-link {
+.intro .link {
     color: inherit;
     font-weight: normal;
     text-decoration: underline;
     text-underline-offset: 0.15em;
+}
+
+.intro .link:hover,
+.intro .link:focus-visible {
+    color: #e1c8fa;
 }
 
 .campaign-toolbar {
@@ -333,6 +336,9 @@ main > header p {
     height: auto;
     margin: 0 0 1rem 1.5rem;
     border-radius: 12px;
+}
+.intro h1{
+    font-size: clamp(2rem, 3vw, 3rem);
 }
 .intro p {
     font-family: Georgia, "Times New Roman", serif;
@@ -553,54 +559,161 @@ body {
 
 
 <!-- World page --->
-.world-contents ul {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 0.5rem 1.5rem;
-    margin: 1.25rem 1rem;
-    padding: 0;
+
+
+.world-page .world-layout {
+    display: grid;
+    grid-template-columns: 13rem minmax(0, 1fr);
+    gap: 2rem;
+    align-items: start;
+}
+
+.world-page .region-index {
+    position: sticky;
+    top: 1rem;
+}
+
+.world-page .region-index h3,
+.world-page .world-entry h3 {
+    margin-top: 0;
+}
+
+.world-page .region-index ul {
     list-style: none;
+    margin: 0;
+    padding: 0;
 }
 
-.world-contents a {
-    color: #e8c88a;
-    text-underline-offset: 0.2em;
+.world-page .region-index li + li {
+    margin-top: 0.5rem;
 }
 
-.world-contents a:hover,
-.world-contents a:focus-visible {
-    color: #e1c8fa;
+.world-page .world-entry figure {
+    margin: 0;
 }
 
-.world-map,
-.world-history {
-    width: min(92%, 75rem);
-    margin: 2rem auto;
-}
-
-.world-map img {
+.world-page .world-map img,
+.world-page .world-entry img {
     display: block;
-    width: 100%;
+    width: auto;
     height: auto;
+    max-width: 100%;
+    max-height: 75svh;
+    margin-inline: auto;
     border: 1px solid #94794e;
     border-radius: 12px;
 }
 
-.world-section-heading {
-    margin: 0 1rem 1rem;
-    color: #e8c88a;
-    font-family: "Cinzel", Georgia, serif;
+.world-page .world-entry figcaption {
+    margin-top: 0.4rem;
+    font-style: italic;
     text-align: center;
 }
 
-#regions .featurette + .featurette {
-    margin-top: 1.5rem;
+.world-page .world-entry p {
+    max-width: 68ch;
+    line-height: 1.6;
 }
 
-.world-history {
-    max-width: 65ch;
+.world-page .world-entry + .world-entry {
+    margin-top: 3rem;
+}
+
+
+.world-layout {
+    display: grid;
+    grid-template-columns: clamp(13rem, 23vw, 18rem) minmax(0, 1fr);
+    align-items: start;
+    gap: clamp(1rem, 3vw, 3rem);
+    width: calc(100% - 2rem);
+    margin-inline: auto;
+}
+#regions .world-entry .lead {
+    width: 100%;
+    max-width: none;
+}
+
+.region-index {
+    position: sticky;
+    top: 1rem;
+
+    max-height: calc(100dvh - 5.5rem);
+    overflow-y: auto;
+
+    padding: 1rem;
+    background-color: #223746;
+    border: 1px solid #94794e;
+    border-radius: 12px;
+    box-shadow: 0 4px 14px rgb(0 0 0 / 25%);
+}
+
+.region-index h3 {
+    margin: 0 0 0.6rem;
+    padding-bottom: 0.6rem;
+    border-bottom: 1px solid #796847;
+    color: #e8c88a;
+    font-family: "Cinzel", Georgia, serif;
+    font-size: 1.1rem;
+}
+
+.region-index ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.region-index a {
+    display: block;
+    padding: 0.45rem 0.6rem;
+    border-radius: 5px;
+    color: #f3e8d0;
     font-family: Georgia, serif;
-    font-size: 1.125rem;
-    line-height: 1.65;
+    line-height: 1.35;
+    text-decoration: none;
+}
+
+.region-index a:hover,
+.region-index a:focus-visible {
+    background-color: #304454;
+    color: #e1c8fa;
+}
+
+.region-index a:focus-visible {
+    outline: 2px solid #c197ea;
+}
+
+.world-entries {
+    min-width: 0;
+}
+
+.world-entry {
+    scroll-margin-top: 1rem;
+}
+
+.world-entry img {
+    max-width: 100%;
+    height: auto;
+}
+
+
+@media (max-width: 767px) {
+    .world-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .region-index {
+        position: static;
+        max-height: none;
+        overflow: visible;
+    }
+}
+
+@media (max-width: 760px) {
+    .world-page .world-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .world-page .region-index {
+        position: static;
+    }
 }
