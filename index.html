@@ -3,45 +3,207 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Coming Soon</title>
+  <title>Triton Campaign</title>
   <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
   <main>
-    <h1>My Portfolio</h1>
-    <img src="wait im goated.jpg" alt="goated">
-    <div class="screenshots">
-      <img src="screenshots/Screenshot 2026-11-23 192049.png" alt="1">
-      <img src="screenshots/Screenshot 2026-11-23 192111.png" alt="2">
-      <img src="screenshots/Screenshot 2026-11-23 192123.png" alt="3">
-      <img src="screenshots/Screenshot 2026-11-23 192136.png" alt="4">
-      <img src="screenshots/Screenshot 2026-11-23 192149.png" alt="5">
-      <img src="screenshots/Screenshot 2026-11-23 192157.png" alt="6">
-      <img src="screenshots/Screenshot 2026-11-23 192302.png" alt="7">
-      <img src="screenshots/Screenshot 2026-11-23 192308.png" alt="8">
-      <img src="screenshots/Screenshot 2026-11-23 192354.png" alt="9">
-      <img src="screenshots/Screenshot 2026-11-23 192404.png" alt="10">
-      <img src="screenshots/Screenshot 2026-11-23 192413.png" alt="11">
-      <img src="screenshots/Screenshot 2026-11-23 192420.png" alt="12">
+    <div class="banner">
+      <img class="banner-image"
+         src="campaign images/Wyrm's Peak.JPG"
+         alt="Wyrm's Peak Banner"
+         width="1750"
+         height="876">
+
+      <div class="banner-caption">
+        <p class="banner-text">Welcome <span class="banner-to">to</span> Triton</p>
+        <p class="banner-subtext">The Continent of Legends</p>
+      </div>
+    </div>
+    <header>
+      <h1>Triton: The Epic of Ages</h1>
+      <p>An ongoing homebrew Dungeons & Dragons 5e Campaign </p>
+    </header>
+
+   <div class="campaign-toolbar">
+    <!-- Summaries Icon -->
+    <details class="session-summaries" name="campaign-menu">
+      <summary>
+        <img src="campaign images/plain book Icon.png"
+             class="session-book"
+             alt="">
+        <span>Session Summaries</span>
+      </summary>
+
+      <table class="session-links" role="presentation">
+        <tbody>
+            <tr>
+                <td><a href="Triton Notes.pdf" target="_blank" rel="noopener">PDF</a></td>
+                <td><a href="https://docs.google.com/document/d/1eSAcM2m-hqPNEcKFCIBonaeCquzxfAmsbDvwpc5DLhI/edit?usp=sharing" target="_blank" rel="noopener">Live document</a></td>
+            </tr>
+        </tbody>
+      </table>
+    </details>
+    <!-- Navigation Icon -->
+    <details class="navigation" name="campaign-menu">
+        <summary>
+          <img class="nav-dragon"
+          src="campaign images/Flying Dragon Icon.png"
+          alt="">
+          <span class="nav-label">Navigation</span>
+        </summary>
+        <table class="nav-table" role="presentation">
+          <tbody>
+            <tr>
+              <td><a href="world.html">The World</a></td>
+              <td><a href="party.html">The Party</a></td>
+              <td><a href="factions.html">The Factions</a></td>
+              <td><a href="war.html">The War</a></td>
+              <td><a href="contact.html">Contact</a></td>
+            </tr>
+          </tbody>
+        </table>
+     </details>
+
+    <!--Discord Icon-->
+  <div class="discord-icon" name ="campaign-menu">
+    <a href="https://discord.gg/sJqyyR9b7" target="_blank" rel="noopener noreferrer">
+      <img src="campaign images/Discord Icon.png" alt="Discord Server">
+    <span>Discord Server</span>
+    </a>
+    
+  </div>
+  </div>
+
+  <div class="intro"> 
+    <h1>It is the One Hundred and First Year of the Fourth Age... </h1>
+        <img class="intro-leviathan"
+        src="campaign images/Leviathan.png"
+        alt="A leviathan rises from the ocean depths above a shipwreck"> 
+      <p>A century of relative peace has rapidly boiled over into war and conflict sweeping across the entire <a class="world-link" href="world.html">continent of Triton</a>. Evils of ages old and new have emerged while the forces of good have been caught unprepared, wrapped in internal conflict and selfish agendas. One party of adventurers have emerged as the sole hope for the nations of Triton: <strong><a href="players.html">Fate's Dawn</a></strong>.</p>
+      <img class="intro-city"
+        src="campaign images/God Catcher.jpg"
+        alt="The God Catcher towering over Waterdeep"
+        width="1000" height="612">
+      <p>In order to stand a chance against their powerful, dark, and mysterious foes, they must do it all: Navigate political intrigue- making friends and foes out of the numerous <a class="faction-link" href="factions.html">Tritonian Factions</a>, puzzle out treacherous mysteries, find lost treasure, steal legendary magic relics, uncover lost lore, travel across continents, oceans, and through the sky, and face down each of their own personal demons that threaten to tear them apart before they ever come face to face with the enemy.</p>
+      <p>Only one thing in this <a class="war-link" href="war.html">Veiled War</a> is for certain: <strong>The world will never be the same.</strong></p>
+  </div>
+  
+<hr class="featurette-divider">
+
+<section id="the-world" class="row featurette">
+    <!-- Left column: heading, description, and button -->
+    <div class="col-md-7">
+        <h2 class="featurette-heading">The World of Triton</h2>
+
+        <p class="lead">
+            From the bustling port metropolis of Waterdeep to the harsh Arid
+            Plains of Kharr, explore the different racial and cultural nations
+            of Triton. Uncover the rich traditions of legendary tales bristling
+            with heroes and villains that make up the history and identity of
+            the land.
+        </p>
+
+        <p class="lead">
+            You can celebrate Kirstfeest in Merrimeade, play bloodbowl at the
+            Elhana Academy, discover the engineering marvels of the Dwarven
+            Engineering Corps, meditate in the Elder Grove of the High Elves,
+            sing songs with the halflings in the hidden village of Flowerfell,
+            and so much more.
+        </p>
+
+        <a href="world.html" class="btn btn-primary">Explore the World</a>
     </div>
 
+    <!-- Right column: artwork -->
+    <div class="col-md-5">
+        <img src="campaign images/Elder Grove Autumn.PNG"
+             alt="Elder Grove in autumn">
+    </div>
+</section>
+<section id="the-party" class="row featurette">
+    <!-- Left column: artwork -->
+    <div class="col-md-5">
+        <img src="campaign images/Flint Shield Jump.png"
+             alt="The Party of Fate's Dawn">
+    </div>
 
+    <!-- Right column: heading, description, and button -->
+    <div class="col-md-7">
+        <h2 class="featurette-heading">The Party | Fate's Dawn</h2>
+
+        <p class="lead">
+            Heroes. Traitors. Business Owners. Nuisances. Friends. Family. Depending on whom you ask and where you ask, you will hear a wide range of stories of who Fate's Dawn is. 
+            With origins across the continent, spanning nations, races, factions, and loyalties, Fate's Dawn is an eclectic band of misfits who each left their homes for their own reasons.
+        </p>
+
+        <p class="lead">
+            Formed in Waterdeep following a chance encounter, Fate's Dawn has quickly risen through the ranks of Tritonian adventuring parties, establishing themselves as a force to be reckoned with. 
+            They've overcome tremendous loss, failure and betrayal. They've also slain a dragon, ended a war, pulled of the heist of the age, faced down and befriended a god, and now make preparations to prevent an apocalypse most of the world knows nothing about.
+        </p>
+
+        <p class="lead">
+            Each have loved ones, communities, loyalties, and deeply personal struggles they must contend with: elements they find increasingly intertwined with the threats they must face to save Triton. 
+            They stand in the gap- fighting their war at the nexus point of fate: an age to be defined by war, death, and hatred, or one defined by communities, families, unity, and hope. The tide of the war for Triton's future crashes on around them. <em>Who will be left standing?</em>
+        </p>
+
+
+        <a href="party.html" class="btn btn-primary">Meet the Party</a>
+    </div>
+    </section>  
+    <section id="the-factions" class="row featurette">
+        <div class="col-md-7">
+            <h2 class="featurette-heading">The Factions of Triton</h2>
+
+            <p class="lead">
+                insert text here
+            </p>
+
+            <p class="lead">
+                insert text here
+            </p>
+
+            <a href="factions.html" class="btn btn-primary">Encounter the Factions</a>
+        </div>
+
+        <!-- Right column: artwork -->
+        <div class="col-md-5">
+            <img src="campaign images/Trimark.png"
+                 alt="Map of Triton's Factions">
+        </div>
+    </section>
+    <section id="the-war" class="row featurette">
+        <!-- Left column: artwork -->
+        <div class="col-md-5">
+            <img src="campaign images/Fall of Drand.jpg"
+                 alt="Map of Triton's War">
+        </div>
+
+        <!-- Right column: heading, description, and button -->
+        <div class="col-md-7">
+            <h2 class="featurette-heading">The Veiled War</h2>
+
+            <p class="lead">
+                insert text here
+
+            <p class="lead">
+               insert text here
+            </p>
+
+            <a href="war.html" class="btn btn-primary">Learn About the War</a>
+        </div>
+    </section>
+   <img class="drand-crest" src="campaign images/Drand Crest.png" alt="Drand Crest">
   </main>
-  <nav aria-label="Lesson pages">
-    <ul>
-      <li><a href="Lesson%202%20Practice%20Activity%201/index.html">Lesson 2 Practice Activity 1</a></li>
-      <li><a href="Lesson%203%20Individual%20Assignment%201/index.html">Lesson 3 Individual Assignment 1</a></li>
-      <li><a href="Lesson%204%20Partner%20Lab%201/index.html">Lesson 4 Partner Lab 1</a></li>
-      <li><a href="Lesson%205%20Partner%20Lab%202/index.html">Lesson 5 Partner Lab 2</a></li>
-      <li><a href="Lesson%206%20Individual%20Assignment%202/index.html">Lesson 6 Individual Assignment 2</a></li>
-      <li><a href="Lesson%207%20Individual%20Assignment%203/index.html">Lesson 7 Individual Assignment 3</a></li>
-      <li><a href="Lesson%208%20Lab%201/index.html">Lesson 8 Lab 1</a></li>
-      <li><a href="Lesson%208%20Practice%20Activity%202/index.html">Lesson 8 Practice Activity 2</a></li>
-      <li><a href="Lesson%209%20Lab%201/index.html">Lesson 9 Lab 1</a></li>
-      <li><a href="Lesson%209%20Practice%20Activity%203/index.html">Lesson 9 Practice Activity 3</a></li>
-      <li><a href="Lesson%2010%20Lab%201/index.html">Lesson 10 Lab 1</a></li>
-    </ul>
-  </nav>
+  <footer class="site-footer">
+    <span>Triton: The Epic of Ages</span>
+
+    <nav class="footer-links" aria-label="Footer navigation">
+        <a href="index.html">Home</a>
+        <span aria-hidden="true">|</span>
+        <a href="contact.html">Contact</a>
+    </nav>
+</footer>
 </body>
 </html>

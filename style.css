@@ -1,45 +1,606 @@
+@import url("https://fonts.googleapis.com/css2?family=Cinzel:wght@700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Cormorant+Garamond:ital,wght@1,600&display=swap");
+* {
+    box-sizing: border-box;
+}
+
 body {
-      margin: 0;
-      min-height: 100vh;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      font-family: Arial, sans-serif;
-      background: #f4f4f4;
-      text-align: center;
+    margin: 0;
+    background-color: #1b2b38;
+    color: #f3e8d0;
+   font-family: "Cormorant Garamond", Georgia, serif;
+}
+
+
+.banner {
+    position: relative;
+}
+
+.banner-image {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.banner::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to top, rgba(8, 22, 38, 0.7), transparent 45%);
+    pointer-events: none;
+}
+
+
+.banner-caption {
+    position: absolute;
+    z-index: 1;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    color: #fff6df;
+    text-shadow: 0 6px 8px rgba(6, 18, 33, 0.85);
+}
+
+.banner-text {
+    display: grid;
+    justify-items: center;
+    gap: 0.06em;
+    margin: 0;
+    font-family: "Cinzel", Georgia, serif;
+    font-size: clamp(2rem, 7.8vw, 9rem);
+    font-weight: 700;
+    line-height: 1;
+    text-transform: uppercase;
+}
+
+.banner-text .banner-to {
+    font-size: 0.42em;
+    letter-spacing: 0.12em;
+}
+
+.banner-subtext {
+    margin: 0.6em 0 0;
+    font-family: "Cormorant Garamond", Georgia, serif;
+    font-weight: 600;       
+    font-size: clamp(1.25rem, 2.2vw, 2rem);
+    font-style: italic;
+    line-height: 1.2;
+    text-shadow: 0 2px 5px rgba(6, 18, 33, 0.95);
+}
+
+
+main > header {
+    padding: clamp(2rem, 4vw, 4rem) 1.25rem;
+    text-align: center;
+    background-color: #ecd6a5;
+    background-image:
+        radial-gradient(ellipse at top left, #75402080, transparent 38%),
+        radial-gradient(ellipse at bottom right, #63351999, transparent 42%),
+        radial-gradient(ellipse at top right, #a465324d, transparent 30%),
+        linear-gradient(105deg, #dfbe86, #f6e8c6 45%, #e6ca93);
+    border-block: 2px solid #825332;
+    border-radius: 16px;
+    box-shadow:
+        inset 0 0 8px 2px rgb(78 39 16 / 45%),
+        inset 0 0 32px 4px rgb(132 76 30 / 30%);
+}
+
+main > header h1 {
+    margin: 0;
+    color: #392719;
+    
+    font-size: clamp(2rem, 4vw, 3.75rem);
+    line-height: 1.15;
+}
+
+main > header p {
+    margin: 0.75rem 0 0;
+    color: #59402c;
+    font-size: clamp(1rem, 2vw, 1.4rem);
+    line-height: 1.5;
+}
+
+.intro strong a {
+    color: inherit;
+    text-underline-offset: 0.15em;
+}
+
+.intro strong a:hover,
+.intro strong a:focus-visible {
+    color: #e1c8fa;
+}
+.intro img {
+    display: block;
+    height: auto;
+}
+
+.intro .intro-city {
+    float: right;
+    width: 38%;
+    max-width: 450px;
+    margin: 0 0 1rem 1.5rem;
+    border-radius: 12px;
+}
+
+.intro .intro-leviathan {
+    float: left;
+    clear: right;
+    width: 26%;
+    max-width: 260px;
+    margin: 0.25rem 1.25rem 1rem 0;
+
+    /* Let the text follow the painted edge of the transparent PNG. */
+    shape-outside: url("campaign images/Leviathan watercolor with transparent edges.png");
+    shape-margin: 0.5rem;
+}
+
+.war-link,
+.world-link,
+.faction-link {
+    color: inherit;
+    font-weight: normal;
+    text-decoration: underline;
+    text-underline-offset: 0.15em;
+}
+
+.campaign-toolbar {
+    position: relative;
+    z-index: 2;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+    align-items: center;
+    column-gap: clamp(0.5rem, 2vw, 1.5rem);
+    padding: 0.5rem;
+    background-color: #223746;
+    border-block: 1px solid #ad8954;
+}
+
+.session-summaries {
+    position: relative;
+    grid-column: 1;
+    justify-self: end;
+    max-width: 100%;
+}
+
+.campaign-nav {
+    grid-column: 2;
+}
+
+.campaign-toolbar summary {
+    display: grid;
+    place-items: center;
+    padding: 0.4rem;
+    border-radius: 8px;
+    color: #f3e8d0;
+    font-family: "Cinzel", Georgia, serif;
+    font-weight: 700;
+    text-align: center;
+    list-style: none;
+    cursor: pointer;
+}
+
+
+.session-summaries summary {
+    gap: 0.2rem;
+    font-size: clamp(0.75rem, 1.2vw, 0.95rem);
+    line-height: 1.2;
+}
+
+.session-book {
+    display: block;
+    width: clamp(42px, 5vw, 58px);
+    height: auto;
+}
+
+
+.nav-dragon,
+.nav-label {
+    grid-area: 1 / 1;
+}
+
+.nav-dragon {
+    display: block;
+    width: clamp(110px, 16vw, 175px);
+    height: auto;
+}
+
+.nav-label {
+    z-index: 1;
+    color: #fff6df;
+    font-size: clamp(1rem, 1.5vw, 1.2rem);
+    letter-spacing: 0.04em;
+    -webkit-text-stroke: 2px #182735;
+    paint-order: stroke fill;
+}
+
+
+.nav-table,
+.session-links {
+    position: absolute;
+    top: 100%;
+    table-layout: fixed;
+    border-collapse: collapse;
+    background-color: #192b38;
+    border-block: 1px solid #ad8954;
+    box-shadow: 0 6px 12px rgb(0 0 0 / 25%);
+}
+
+
+.nav-table {
+    left: 0;
+    width: 100%;
+}
+
+
+.session-links {
+    left: 50%;
+    transform: translateX(-50%);
+    width: 16rem;
+}
+
+.campaign-toolbar td {
+    padding: 0;
+    text-align: center;
+    vertical-align: middle;
+}
+
+.campaign-toolbar td + td {
+    border-left: 1px solid #796847;
+}
+
+.campaign-toolbar td a {
+    display: grid;
+    place-items: center;
+    min-height: 3rem;
+    padding: 0.5rem 0.25rem;
+    color: #f3e8d0;
+    font-family: "Cinzel", Georgia, serif;
+    font-size: clamp(0.8rem, 1.4vw, 1.05rem);
+    line-height: 1.2;
+    text-decoration: none;
+}
+
+.campaign-toolbar summary:hover,
+.campaign-toolbar details[open] > summary,
+.campaign-toolbar td a:hover {
+    background-color: #304454;
+    color: #e1c8fa;
+}
+
+.campaign-toolbar summary:focus-visible,
+.campaign-toolbar td a:focus-visible {
+    outline: 2px solid #c197ea;
+    outline-offset: -2px;
+}
+
+
+
+.discord-icon {
+    grid-column: 3;
+    justify-self: start;
+    display: grid;
+    justify-items: center;
+    gap: 0.2rem;
+    max-width: 100%;
+    padding: 0.4rem;
+    border-radius: 8px;
+    text-align: center;
+}
+
+
+.discord-icon a {
+    display: block;
+    max-width: 100%;
+    border-radius: 4px;
+}
+
+.discord-icon img {
+    display: block;
+    
+    width: auto;
+    height: clamp(42px, 5vw, 58px);
+    max-width: 100%;
+    object-fit: contain;
+}
+
+.discord-icon span {
+    color: #f3e8d0;
+    font-family: "Cinzel", Georgia, serif;
+    font-size: clamp(0.75rem, 1.2vw, 0.95rem);
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+.discord-icon a:hover,
+.discord-icon a:focus-visible {
+    background-color: #304454;
+}
+
+.discord-icon a:focus-visible {
+    outline: 2px solid #c197ea;
+    outline-offset: 2px;
+}
+
+.intro {
+    display: flow-root;
+}
+
+.intro img {
+    float: right;
+    width: 40%;
+    max-width: 450px;
+    height: auto;
+    margin: 0 0 1rem 1.5rem;
+    border-radius: 12px;
+}
+.intro p {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(1.25rem, 1rem + 0.6vw, 1.5rem);
+    line-height: 1.65;
+    margin: 0 0 1em;
+}
+
+.intro strong {
+    font-family: "Cinzel", Georgia, serif;
+    font-weight: 700;
+    color: #e8c88a;
+}
+
+/* Divider between campaign page previews */
+.featurette-divider {
+    width: min(90%, 70rem);
+    height: 1px;
+    margin: clamp(2rem, 5vw, 4rem) auto;
+    border: 0;
+    opacity: 1;
+    background: linear-gradient(to right, transparent, #ad8954 25% 75%, transparent);
+}
+
+/* Text on the left, artwork on the right */
+.row.featurette {
+    display: grid;
+    grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+    align-items: center;
+    gap: clamp(1.25rem, 3vw, 3rem);
+    width: calc(100% - 2rem);
+    max-width: none;
+    margin-inline: auto;
+    background: linear-gradient(135deg, #2b4253, #233746);
+    border: 1px solid #74664e;
+    border-radius: 16px;
+    padding: clamp(1rem, 2.5vw, 2.5rem);
+    box-shadow: 0 6px 18px rgb(0 0 0 / 18%);
+}
+
+
+.row.featurette > div {
+    width: auto;
+    min-width: 0;
+    max-width: none;
+}
+
+.featurette-heading {
+    margin: 0 0 0.75rem;
+    color: #e8c88a;
+    font-family: "Cinzel", Georgia, serif;
+    font-size: clamp(1.75rem, 3.2vw, 3rem);
+    line-height: 1.15;
+}
+
+.featurette .lead {
+    max-width: 65ch;
+    margin: 0 0 1.25rem;
+    color: #f3e8d0;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(1.05rem, 1.35vw, 1.25rem);
+    line-height: 1.65;
+}
+
+.featurette img {
+    display: block;
+    width: 100%;
+    height: auto;
+    max-width: none;
+    border: 1px solid #94794e;
+    border-radius: 12px;
+    box-shadow: 0 6px 18px rgb(0 0 0 / 25%);
+}
+
+.featurette .btn-primary {
+    display: inline-block;
+    padding: 0.65rem 1.1rem;
+    border: 1px solid #ad8954;
+    border-radius: 6px;
+    background-color: #223746;
+    color: #f3e8d0;
+    font-family: "Cinzel", Georgia, serif;
+    font-weight: 700;
+    text-decoration: none;
+}
+.featurette-divider {
+    width: calc(100% - 2rem);
+    max-width: none;
+}
+
+.featurette .btn-primary:hover,
+.featurette .btn-primary:focus-visible {
+    border-color: #c197ea;
+    background-color: #304454;
+    color: #eedcff;
+}
+
+.featurette .btn-primary:focus-visible {
+    outline: 2px solid #c197ea;
+    outline-offset: 3px;
+}
+
+body {
+    padding-bottom: 4.5rem;
+}
+.drand-crest {
+    display: block;
+    width: clamp(90px, 12vw, 140px);
+    max-width: 100%;
+    height: auto;
+    margin: 2rem auto;
+}
+
+.site-footer {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    z-index: 5;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: 0.5rem clamp(1rem, 4vw, 3rem);
+
+    background-color: #192b38;
+    border-top: 1px solid #ad8954;
+    color: #f3e8d0;
+    font-family: "Cinzel", Georgia, serif;
+    font-size: clamp(0.8rem, 1.2vw, 1rem);
+}
+
+.site-footer a {
+    padding: 0.5rem 0.25rem;
+    color: #e8c88a;
+    text-underline-offset: 0.2em;
+}
+
+.site-footer a:hover,
+.site-footer a:focus-visible {
+    color: #e1c8fa;
+}
+
+.site-footer a:focus-visible {
+    outline: 2px solid #c197ea;
+    outline-offset: 2px;
+}
+
+
+@media (max-width: 767px) {
+    .row.featurette {
+        grid-template-columns: 1fr;
+        gap: 1.25rem;
+    }
+}
+@media (min-width: 768px) {
+    #the-world {
+        grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+    }
+}
+@media (max-width: 700px) {
+    .intro .intro-city,
+    .intro .intro-leviathan {
+        float: none;
+        clear: none;
+        width: 100%;
+        margin: 1rem auto;
     }
 
-    img {
-      width: 300px;
-      max-width: 80vw;
+    .intro .intro-leviathan {
+        max-width: 220px;
+    }
+}
+
+@media (max-width: 600px) {
+    .banner-caption {
+        left: 5%;
+        transform: translateY(-50%);
+        text-align: left;
     }
 
-    main {
-      flex: 1;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
+    .banner-text {
+        justify-items: start;
+        font-size: clamp(1.75rem, 8vw, 2.75rem);
     }
 
-    nav {
-      width: 100%;
-      box-sizing: border-box;
-      padding: 1rem;
-      background: #fff;
-      border-top: 1px solid #ddd;
+    .banner-subtext {
+        margin-top: 0.35em;
+        font-size: 1rem;
+    }
+    .nav-table a {
+        min-height: 3.25rem;
+        padding-inline: 0.125rem;
+    }
+    .campaign-toolbar {
+        column-gap: 0.25rem;
     }
 
-    nav ul {
-      margin: 0;
-      padding: 0;
-      list-style: none;
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: center;
-      gap: 0.5rem 1.25rem;
+    
+    .session-summaries {
+        position: static;
     }
 
-    nav a {
-      color: #333;
+    .session-links {
+        left: 0;
+        width: min(16rem, 100%);
+        transform: none;
     }
+}
+@media (min-width: 601px) {
+    .banner-text {
+        display: block;
+        white-space: nowrap;
+    }
+}
+
+
+
+<!-- World page -->
+.world-contents ul {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.5rem 1.5rem;
+    margin: 1.25rem 1rem;
+    padding: 0;
+    list-style: none;
+}
+
+.world-contents a {
+    color: #e8c88a;
+    text-underline-offset: 0.2em;
+}
+
+.world-contents a:hover,
+.world-contents a:focus-visible {
+    color: #e1c8fa;
+}
+
+.world-map,
+.world-history {
+    width: min(92%, 75rem);
+    margin: 2rem auto;
+}
+
+.world-map img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border: 1px solid #94794e;
+    border-radius: 12px;
+}
+
+.world-section-heading {
+    margin: 0 1rem 1rem;
+    color: #e8c88a;
+    font-family: "Cinzel", Georgia, serif;
+    text-align: center;
+}
+
+#regions .featurette + .featurette {
+    margin-top: 1.5rem;
+}
+
+.world-history {
+    max-width: 65ch;
+    font-family: Georgia, serif;
+    font-size: 1.125rem;
+    line-height: 1.65;
+}
