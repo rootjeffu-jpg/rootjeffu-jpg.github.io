@@ -1,5 +1,6 @@
 @import url("https://fonts.googleapis.com/css2?family=Cinzel:wght@700&display=swap");
 @import url("https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Cormorant+Garamond:ital,wght@1,600&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Cormorant+Garamond:ital,wght@1,600&family=Spectral:wght@400;700&display=swap");
 * {
     box-sizing: border-box;
 }
@@ -130,7 +131,6 @@ main > header p {
     max-width: 260px;
     margin: 0.25rem 1.25rem 1rem 0;
 
-    /* Let the text follow the painted edge of the transparent PNG. */
     shape-outside: url("campaign images/Leviathan watercolor with transparent edges.png");
     shape-margin: 0.5rem;
 }
@@ -353,7 +353,7 @@ main > header p {
     color: #e8c88a;
 }
 
-/* Divider between campaign page previews */
+
 .featurette-divider {
     width: min(90%, 70rem);
     height: 1px;
@@ -363,7 +363,7 @@ main > header p {
     background: linear-gradient(to right, transparent, #ad8954 25% 75%, transparent);
 }
 
-/* Text on the left, artwork on the right */
+
 .row.featurette {
     display: grid;
     grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
@@ -716,4 +716,414 @@ body {
     .world-page .region-index {
         position: static;
     }
+}
+
+
+
+<!-- The Party--->
+
+.party-page .party-banner {
+    display: grid;
+}
+
+.party-page .party-banner > img,
+.party-page .party-banner > h1 {
+    grid-area: 1 / 1;
+}
+
+.party-page .party-banner > img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.party-page .party-banner > h1 {
+    position: static;
+    align-self: end;
+    z-index: 1;
+    margin: 0;
+    padding: 1em 0.5em 0.25em;
+    text-align: center;
+    font-family: "Cinzel", Georgia, serif;
+    font-size: clamp(2rem, 5vw, 5rem);
+    line-height: 1.1;
+    color: #fff6df;
+    background: linear-gradient(to top, rgb(10 20 30 / 85%), transparent);
+}
+
+/* Portrait carousel */
+.party-gallery {
+    width: min(96%, 66rem);
+    margin: 2rem auto;
+}
+
+.party-gallery h2,
+.party-profile h3 {
+    color: #e8c88a;
+    font-family: "Cinzel", Georgia, serif;
+    text-align: center;
+}
+
+.party-controls {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr) auto;
+    align-items: center;
+    gap: clamp(0.25rem, 1vw, 1rem);
+}
+
+.party-controls > button {
+    width: 2.75rem;
+    height: 2.75rem;
+    border: 1px solid #ad8954;
+    border-radius: 50%;
+    background: #223746;
+    color: #f3e8d0;
+    font-size: 1.4rem;
+    cursor: pointer;
+}
+
+.party-controls > button:hover:enabled {
+    background: #304454;
+    color: #e1c8fa;
+}
+
+.party-controls > button:disabled {
+    opacity: 0.35;
+    cursor: default;
+}
+
+.party-track {
+    display: flex;
+    align-items: center;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    overscroll-behavior-x: contain;
+    scrollbar-width: thin;
+    scrollbar-color: #ad8954 #192b38;
+}
+
+
+.party-track::before,
+.party-track::after {
+    content: "";
+    flex: 0 0 25%;
+}
+
+.party-portrait {
+    flex: 0 0 50%;
+    min-width: 0;
+    padding: 0.3rem;
+    border: 0;
+    background: transparent;
+    scroll-snap-align: center;
+    transform: scale(0.78);
+    opacity: 0.65;
+    transition: transform 220ms ease, opacity 220ms ease;
+    cursor: pointer;
+}
+
+.party-portrait[aria-current="true"] {
+    transform: scale(1);
+    opacity: 1;
+}
+
+.party-portrait img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 4 / 5;
+    object-fit: cover;
+    object-position: center 25%;
+    border: 1px solid #ad8954;
+    border-radius: 12px;
+}
+
+.party-controls button:focus-visible,
+.party-track:focus-visible {
+    outline: 2px solid #c197ea;
+    outline-offset: -2px;
+}
+
+
+.party-profile {
+    max-width: 46rem;
+    margin: 1rem auto 0;
+    padding: clamp(1rem, 3vw, 2rem);
+    background: #223746;
+    border: 1px solid #74664e;
+    border-radius: 12px;
+}
+
+.party-profile h3 {
+    margin: 0 0 1rem;
+    font-size: clamp(1.5rem, 3vw, 2.25rem);
+}
+
+.party-stats {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 1rem;
+    margin: 0;
+    text-align: center;
+}
+
+.party-stats dt {
+    margin-bottom: 0.25rem;
+    color: #e8c88a;
+    font-family: "Cinzel", Georgia, serif;
+    font-weight: 700;
+}
+
+.party-stats dd {
+    margin: 0;
+}
+
+#character-blurb {
+    margin: 1.25rem 0 0;
+    font-family: Georgia, serif;
+    line-height: 1.65;
+}
+
+@media (max-width: 600px) {
+    .party-track::before,
+    .party-track::after {
+        flex-basis: 15%;
+    }
+
+    .party-portrait {
+        flex-basis: 70%;
+    }
+
+    .party-stats {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .party-portrait {
+        transition: none;
+    }
+}
+
+
+
+<!-- Factions Page --->
+
+.faction-directory {
+    width: min(94%, 64rem);
+    margin: clamp(1.5rem, 4vw, 3.5rem) auto;
+    color: #f3e8d0;
+   font-family: "Spectral", Georgia, serif;
+    line-height: 1.6;
+}
+
+.faction-directory > ul {
+    display: grid;
+    gap: 0.85rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+
+.faction-directory > ul > li {
+    --region-color: #98bed8;
+    background: linear-gradient(110deg, #2b4253, #203442 75%);
+    border: 1px solid #52616a;
+    border-left: 5px solid var(--region-color);
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgb(0 0 0 / 18%);
+}
+
+.faction-directory > ul > li:nth-child(2) { --region-color: #e2bb78; } /* Central */
+.faction-directory > ul > li:nth-child(3) { --region-color: #9ac99b; } /* Elven Wilds */
+.faction-directory > ul > li:nth-child(4) { --region-color: #67c3ab; } /* Emerald Empire */
+.faction-directory > ul > li:nth-child(5) { --region-color: #e4a078; } /* Khar */
+
+
+.faction-directory summary {
+    padding: 0.55rem 0.8rem;
+    border-radius: 4px;
+    color: #f3e8d0;
+    cursor: pointer;
+}
+
+.faction-directory summary::marker {
+    color: var(--region-color);
+}
+
+.faction-directory summary:hover {
+    background-color: #344e60;
+}
+
+.faction-directory summary:focus-visible {
+    outline: 2px solid #c197ea;
+    outline-offset: -2px;
+}
+
+.faction-directory details[open] > summary {
+    color: var(--region-color);
+}
+
+
+.faction-directory > ul > li > details > summary {
+    padding: 1rem clamp(0.8rem, 2vw, 1.4rem);
+    font-family: "Cinzel", Georgia, serif;
+    font-size: clamp(1.1rem, 2.2vw, 1.55rem);
+    font-weight: 700;
+}
+
+.faction-directory > ul > li > details[open] > summary {
+    border-bottom: 1px solid #52616a;
+}
+
+
+
+.faction-directory ul:has(> li > details):not(.faction-directory > ul) {
+    margin: 0.5rem 0.75rem 0.85rem clamp(0.75rem, 2vw, 1.5rem);
+    padding-left: 0.65rem;
+    border-left: 1px solid #64747b;
+    list-style: none;
+}
+
+.faction-directory li > details > ul > li > details > summary {
+    font-weight: 700;
+}
+
+.faction-directory details > p {
+    max-width: 75ch;
+    margin: 0.65rem 1rem 1rem;
+}
+
+
+.faction-directory li::marker {
+    color: var(--region-color);
+}
+
+@media (max-width: 600px) {
+    .faction-directory {
+        width: calc(100% - 1rem);
+    }
+
+    .faction-directory ul:has(> li > details):not(.faction-directory > ul) {
+        margin-inline: 0.5rem;
+        padding-left: 0.35rem;
+    }
+
+    .faction-directory details > p {
+        margin-inline: 0.6rem;
+    }
+}
+
+
+<!-- War page --->
+
+.territory-map,
+.territory-standings {
+    width: min(94%, 72rem);
+    margin: clamp(1.5rem, 4vw, 3rem) auto;
+}
+
+.war-page section h2 {
+    margin: 0 0 1rem;
+    color: #e8c88a;
+    font-family: "Cinzel", Georgia, serif;
+    font-size: clamp(1.5rem, 3vw, 2.25rem);
+    text-align: center;
+}
+
+.territory-map a {
+    display: block;
+    width: fit-content;
+    max-width: 100%;
+    margin-inline: auto;
+    border-radius: 10px;
+    cursor: zoom-in;
+}
+
+.territory-map a:focus-visible {
+    outline: 3px solid #c197ea;
+    outline-offset: 4px;
+}
+
+.territory-map img {
+    display: block;
+    width: auto;
+    height: auto;
+    max-width: 100%;
+    max-height: 70svh;
+    border: 1px solid #94794e;
+    border-radius: 10px;
+}
+
+/* Territory scoreboard */
+.territory-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 8.5rem), 1fr));
+    gap: 0.75rem;
+    margin: 0;
+}
+
+.territory-card {
+    display: grid;
+    align-content: space-between;
+    gap: 0.75rem;
+    padding: 1rem 0.5rem;
+    text-align: center;
+    background: linear-gradient(145deg, #2b4253, #203442);
+    border: 1px solid #52616a;
+    border-top: 4px solid var(--faction-color);
+    border-radius: 8px;
+}
+
+.territory-card dt {
+    color: #f3e8d0;
+    font-family: "Cinzel", Georgia, serif;
+    font-size: 1rem;
+    font-weight: 700;
+}
+
+.territory-card dd {
+    margin: 0;
+    color: var(--faction-color);
+    font-family: "Spectral", Georgia, serif;
+    font-size: clamp(2rem, 4vw, 3rem);
+    font-weight: 700;
+    font-variant-numeric: lining-nums tabular-nums;
+    line-height: 1;
+}
+
+.territory-card dd::after {
+    content: "territory points";
+    display: block;
+    margin-top: 0.4rem;
+    color: #e0d8c9;
+    font-size: 0.85rem;
+    font-weight: 400;
+}
+
+#score-waterdeep { --faction-color: #91bee3; }
+#score-orcs      { --faction-color: #e39a82; }
+#score-dwarves   { --faction-color: #76c6ac; }
+#score-elves     { --faction-color: #b0cd8b; }
+#score-yuross    { --faction-color: #e7c57f; }
+#score-peliander { --faction-color: #c7a5e3; }
+#score-khardom   { --faction-color: #e9b08a; }
+#score-barovia { --faction-color: #b6aecb; }
+
+.points-blurb {
+    grid-column: 1 / -1;
+    width: min(94%, 48rem);
+    margin: 1.5rem auto;
+    padding: 1rem 1.25rem;
+    background-color: #ecddb9;
+    border-left: 4px solid #ad8954;
+    border-radius: 0 8px 8px 0;
+    color: #392e23;
+}
+
+.points-blurb p {
+    margin: 0;
+    font-family: "Spectral", Georgia, serif;
+    font-size: clamp(1rem, 1.5vw, 1.15rem);
+    line-height: 1.6;
 }

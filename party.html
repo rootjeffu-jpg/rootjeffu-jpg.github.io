@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>The Party | Triton: The Epic of Ages</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="party.js" defer></script>
+</head>
+
+<body>
+    <main class="party-page">
+        
+        <!-- Campaign toolbar -->
+        <div class="campaign-toolbar">
+
+            <!-- Session Summaries -->
+            <details class="session-summaries" name="campaign-menu">
+                <summary>
+                    <img class="session-book"
+                         src="campaign images/plain book Icon.png"
+                         alt="">
+                    <span>Session Summaries</span>
+                </summary>
+
+                <table class="session-links" role="presentation">
+                    <tbody>
+                        <tr>
+                            <td>
+                                <a href="Triton Notes.pdf"
+                                   target="_blank"
+                                   rel="noopener">PDF</a>
+                            </td>
+                            <td>
+                                <a href="https://docs.google.com/document/d/1eSAcM2m-hqPNEcKFCIBonaeCquzxfAmsbDvwpc5DLhI/edit?usp=sharing"
+                                   target="_blank"
+                                   rel="noopener">Live document</a>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </details>
+
+            <!-- Site navigation -->
+            <details class="campaign-nav" name="campaign-menu">
+                <summary>
+                    <img class="nav-dragon"
+                         src="campaign images/Flying Dragon Icon.png"
+                         alt="">
+                    <span class="nav-label">Navigation</span>
+                </summary>
+
+                <nav aria-label="Campaign navigation">
+                    <table class="nav-table" role="presentation">
+                        <tbody>
+                            <tr>
+                                <td><a href="world.html">The World</a></td>
+                                <td><a href="party.html" aria-current="page">The Party</a></td>
+                                <td><a href="factions.html">The Factions</a></td>
+                                <td><a href="war.html">The War</a></td>
+                                <td><a href="story.html">The Story</a></td>
+                                <td><a href="contact.html">Contact</a></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </nav>
+            </details>
+
+            <!-- Discord -->
+            <div class="discord-icon">
+                <a href="https://discord.gg/sJqyyR9b7"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    <img src="campaign images/Discord Icon.png" alt="">
+                    <span>Discord Server</span>
+                </a>
+            </div>
+
+        </div>
+
+<div class="party-banner">
+    <img src="campaign images/Fates Dawn.png"
+         alt="The adventurers of Fate's Dawn gathered together">
+    <h1>Fate's Dawn</h1>
+</div>
+
+
+        <!-- Character carousel -->
+        <section class="party-gallery" aria-labelledby="party-heading">
+            <h2 id="party-heading">Meet the Party</h2>
+
+            <div class="party-controls">
+                <button type="button"
+                        id="party-prev"
+                        aria-label="Previous character"
+                        aria-controls="party-track">
+                    &#8592;
+                </button>
+
+                
+                <div class="party-track"
+                     id="party-track"
+                     role="group"
+                     aria-label="Character portraits"
+                     tabindex="0">
+                </div>
+
+                <button type="button"
+                        id="party-next"
+                        aria-label="Next character"
+                        aria-controls="party-track">
+                    &#8594;
+                </button>
+            </div>
+
+            
+            <article class="party-profile" aria-labelledby="character-name">
+                <h3 id="character-name" aria-live="polite"></h3>
+
+                <dl class="party-stats">
+                    <div>
+                        <dt>Class</dt>
+                        <dd id="character-class"></dd>
+                    </div>
+                    <div>
+                        <dt>Race</dt>
+                        <dd id="character-race"></dd>
+                    </div>
+                    <div>
+                        <dt>Home of Origin</dt>
+                        <dd id="character-background"></dd>
+                    </div>
+                    <div>
+                        <dt>Status</dt>
+                        <dd id="character-status"></dd>
+                    </div>
+                </dl>
+
+                <p id="character-blurb"></p>
+            </article>
+        </section>
+
+    </main>
+
+    <!-- Fixed footer -->
+    <footer class="site-footer">
+        <span>Triton: The Epic of Ages</span>
+
+        <nav class="footer-links" aria-label="Footer navigation">
+            <a href="index.html">Home</a>
+            <span aria-hidden="true">|</span>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </footer>
+</body>
+</html>
