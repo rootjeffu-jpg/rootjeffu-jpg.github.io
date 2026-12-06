@@ -835,6 +835,11 @@ body {
     object-position: center 25%;
     border: 1px solid #ad8954;
     border-radius: 12px;
+    transition: filter 220ms ease;
+}
+
+.party-portrait[aria-current="false"] img {
+    filter: saturate(0.65);
 }
 
 .party-controls button:focus-visible,
@@ -899,7 +904,8 @@ body {
 }
 
 @media (prefers-reduced-motion: reduce) {
-    .party-portrait {
+    .party-portrait,
+    .party-portrait img {
         transition: none;
     }
 }
@@ -1187,4 +1193,169 @@ body {
     border-left: 3px solid #c197ea;
     background-color: #192b38;
 }
+.contact-page .contact-image {
+    display: block;
+    width: min(92%, 44rem);
+    height: auto;
+    margin: 1.5rem auto 2rem;
+    border: 1px solid #94794e;
+    border-radius: 12px;
+    box-shadow: 0 6px 16px rgb(0 0 0 / 25%);
+}
 
+<!-- Story So Far --->
+
+.story-page .story-chapter {
+    width: min(94%, 76rem);
+    margin: clamp(2.5rem, 6vw, 5rem) auto;
+}
+
+.story-chapter > h2 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: clamp(0.75rem, 2vw, 1.5rem);
+    margin: 0 0 1.5rem;
+    color: #e8c88a;
+    font-family: "Cinzel", Georgia, serif;
+    font-size: clamp(1.8rem, 4vw, 3.2rem);
+    line-height: 1.15;
+}
+
+.story-chapter > h2::before,
+.story-chapter > h2::after {
+    content: "";
+    flex: 1;
+    max-width: 12rem;
+    height: 1px;
+    background: linear-gradient(to right, transparent, #ad8954);
+}
+
+.story-chapter > h2::after {
+    transform: rotate(180deg);
+}
+
+
+.story-arc {
+    display: grid;
+    grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+    grid-template-areas:
+        "art title"
+        "art events";
+    align-content: center;
+    align-items: start;
+    gap: 0.85rem clamp(1.25rem, 3vw, 2.5rem);
+
+    margin-bottom: 1.5rem;
+    padding: clamp(1rem, 2.5vw, 2rem);
+    background: linear-gradient(115deg, #2b4253, #203442);
+    border: 1px solid #74664e;
+    border-radius: 12px;
+    box-shadow: 0 5px 16px rgb(0 0 0 / 18%);
+}
+
+
+.story-arc:nth-of-type(even) {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr);
+    grid-template-areas:
+        "title art"
+        "events art";
+}
+
+.story-arc > h3 {
+    grid-area: title;
+    align-self: end;
+    margin: 0;
+    color: #e8c88a;
+    font-family: "Cinzel", Georgia, serif;
+    font-size: clamp(1.35rem, 2.5vw, 2.1rem);
+    line-height: 1.2;
+}
+
+.arc-location {
+    display: block;
+    margin-top: 0.35rem;
+    color: #d3c2ab;
+    font-family: "Cormorant Garamond", Georgia, serif;
+    font-size: 1.15rem;
+    font-style: italic;
+    font-weight: 600;
+}
+
+.arc-image {
+    grid-area: art;
+    align-self: center;
+    justify-self: center;
+    display: block;
+    width: auto;
+    height: auto;
+    max-width: 100%;
+    max-height: 27rem;
+    border: 1px solid #94794e;
+    border-radius: 8px;
+}
+
+/
+.story-arc > ul {
+    grid-area: events;
+    margin: 0 0 0 0.3rem;
+    padding: 0;
+    border-left: 1px solid #81745f;
+    list-style: none;
+    color: #f3e8d0;
+    font-family: "Spectral", Georgia, serif;
+    font-size: clamp(1rem, 1.35vw, 1.15rem);
+    line-height: 1.5;
+}
+
+.story-arc li {
+    position: relative;
+    padding: 0.3rem 0 0.3rem 1.1rem;
+}
+
+.story-arc li::before {
+    content: "";
+    position: absolute;
+    top: 1em;
+    left: 0;
+    width: 0.4rem;
+    height: 0.4rem;
+    background-color: #c197ea;
+    transform: translate(-60%, -50%) rotate(45deg);
+}
+
+
+.story-interlude {
+    margin: clamp(2rem, 5vw, 4rem) 0 0.8rem;
+    color: #d5b3f2;
+    font-family: "Cormorant Garamond", Georgia, serif;
+    font-size: clamp(1.6rem, 3vw, 2.4rem);
+    text-align: center;
+}
+
+.interlude-image {
+    display: block;
+    width: auto;
+    height: auto;
+    max-width: min(100%, 52rem);
+    max-height: 65svh;
+    margin-inline: auto;
+    border: 1px solid #796488;
+    border-radius: 8px;
+}
+
+@media (max-width: 767px) {
+    .story-arc,
+    .story-arc:nth-of-type(even) {
+        grid-template-columns: minmax(0, 1fr);
+        grid-template-areas:
+            "title"
+            "art"
+            "events";
+        gap: 1rem;
+    }
+
+    .arc-image {
+        max-height: 55svh;
+    }
+}
